@@ -2,6 +2,11 @@
 
 **Release 2.1.4.** Das Plugin läuft in einer Test-Shopware (6.7.2.2, lokal) und in der MGD-Demo-Shopware (6.7.15.1). Bitte trotzdem noch nicht in einem echten Shop einsetzen.
 
+## Neu ab Version 2.5.5
+
+- Jede MGD-Seite hat oben denselben Kopf mit Umschalter **Automatisch · Hell · Dunkel** und dem Knopf **Jetzt prüfen**.
+- Es gibt eine **Lizenzkarte**. Dort siehst du deinen kostenlosen Schlüssel (verdeckt, mit Klick auf **Anzeigen** sichtbar).
+
 ## Was ist das?
 
 Ein Slider (Bilder zum Durchblättern) für die Erlebniswelten in Shopware. Es gibt zwei Arten:
