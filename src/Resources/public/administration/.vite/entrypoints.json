@@ -5,7 +5,7 @@
       "css": [],
       "dynamic": [],
       "js": [
-        "/bundles/mgdslider/administration/assets/mgd-slider-C2Mw5xaK.js"
+        "/bundles/mgdslider/administration/js/mgd-slider.js"
       ],
       "legacy": false,
       "preload": []
