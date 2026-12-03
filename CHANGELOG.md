@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.5.6] - 2026-12-03
+
+- Baukasten 1.22.2 (für Shopware keine sichtbare Änderung).
+
 ## [2.5.5] - 2026-12-03
 
 - Einheitlicher Seitenkopf, Lizenzkarte mit Free-Schlüssel, Farben nur Schwarz/Weiß/Rot (Baukasten 1.22.1).
