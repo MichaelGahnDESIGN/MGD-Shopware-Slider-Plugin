@@ -119,7 +119,7 @@ In der Administration unter **Einstellungen > Erweiterungen > MGD Slider** finde
 
 Der Slider setzt keine eigenen Cookies und braucht keine Besucherdaten. Bilder und Skripte kommen vom eigenen Shop-Server.
 
-Nur wenn der Schalter "Installation melden" an ist (ab Werk), meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de: Plugin, Version, Shopsystem, Domain und eine zufällige ID. Die Update-Prüfung ruft ebenfalls theme.michael-gahn.de auf. Abgeschaltet läuft der Slider genauso weiter.
+Nur wenn du den Schalter „Automatische Updates“ einschaltest (ab Werk aus), meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de: Plugin, Version, Shopsystem, Domain und eine zufällige ID. Die Update-Prüfung ruft ebenfalls theme.michael-gahn.de auf. Abgeschaltet läuft der Slider genauso weiter.
 
 <!-- MGD-RELATED:START -->
 ## Skill-Empfehlungen
